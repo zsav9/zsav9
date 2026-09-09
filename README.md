@@ -1,16 +1,60 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**zsav9/zsav9** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<a href="https://github.com/whiteSHADOW1234/TypingSVG"><img src="https://typingsvg.vercel.app/api/svg?width=1000&height=200&backgroundColor=%23000000&backgroundOpacity=0&border=false&lines=%5B%7B%22text%22%3A%22Undergraduate+CS+student+%40+PUCPR%22%2C%22color%22%3A%22%23ffc2df%22%2C%22typingSpeed%22%3A0.03333333333333333%2C%22deleteSpeed%22%3A0.03333333333333333%7D%2C%7B%22text%22%3A%22Cybersec+enthusiast%22%2C%22color%22%3A%22%23ffc2df%22%2C%22typingSpeed%22%3A0.03333333333333333%2C%22deleteSpeed%22%3A0.03333333333333333%7D%2C%7B%22text%22%3A%22Currently+messing+around+with+embedded+systems%22%2C%22color%22%3A%22%23ffc2df%22%2C%22typingSpeed%22%3A0.03333333333333333%2C%22deleteSpeed%22%3A0.03333333333333333%7D%5D" alt="Typing SVG" /></a>
 
-Here are some ideas to get you started:
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br>
+
+<div align="center">
+  <img src="https://img.shields.io/badge/-Undergrad%20CS%20Student-FF6EC7?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/-PUCPR-FFB6DA?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/-Cybersecurity%20%26%20Pentesting-FF85C0?style=for-the-badge&logoColor=white" />
+</div>
+
+<br>
+
+### 🌸 about me! 🌸
+
+I'm an Undergraduate Computer Science student @ PUCPR <br>
+Mostly interested in cybersecurity & pentesting <br>
+Playing around in Arch Linux & Kali Linux as of now!<br>
+<br>
+
+### 🌸 skills && interests 🌸
+<br>
+
+<div align="center">
+
+<div align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" height="40"/>
+   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/arduino/arduino-plain.svg" width="40" height="40" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kalilinux/kalilinux-original.svg" width="40" height="40" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/archlinux/archlinux-original.svg" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/lua/lua-plain.svg" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-plain.svg" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/clion/clion-original.svg" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" width="40" height="40"/>
+  
+  
+</div>
+
+</div>
+
+<br>
+
+### 🌸 random quote 🌸
+
+<div align="center">
+
+![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+
+</div>
