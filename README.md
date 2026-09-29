@@ -43,8 +43,6 @@ Playing around in Arch Linux & Kali Linux as of now!<br>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/clion/clion-original.svg" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" width="40" height="40"/>
-  
-  
 </div>
 
 </div>
@@ -58,3 +56,12 @@ Playing around in Arch Linux & Kali Linux as of now!<br>
 ![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 </div>
+
+
+
+### 🌸 personal projects 🌸
+<br>
+
+currently working on [digiJournal](https://github.com/zsav9/digiJournal)
+
+
