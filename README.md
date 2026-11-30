@@ -64,4 +64,8 @@ Playing around in Arch Linux & Kali Linux as of now!<br>
 
 currently working on [digiJournal](https://github.com/zsav9/digiJournal)
 
+<div align="center">
+<img src=https://files.catbox.moe/fzwnhd.webp width=30> <br>
+</div>
+
 
