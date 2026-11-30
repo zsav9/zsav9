@@ -58,7 +58,10 @@ Playing around in Arch Linux & Kali Linux as of now!<br>
 
 </div>
 
-
+### 🩶 most used languages 🩶
+<div align="center">
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs?username=zsav9&layout=compact&hide_border=true&bg_color=000000&title_color=ffffff&text_color=ffffff" alt="Top languages" />
+</div>
 
 ### 🩶 personal projects 🩶
 <br>
