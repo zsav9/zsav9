@@ -67,7 +67,7 @@ Playing around in Arch Linux & Kali Linux as of now!<br>
 <br>
 
 currently working on [digiJournal](https://github.com/zsav9/digiJournal) <br>
-[conway's game of life](https://github.com/zsav9/GameOfLife)
+[conway's game of life](https://github.com/zsav9/GameOfLife) <br>
 [cookieing](https://github.com/zsav9/cookieing)
 
 <div align="center">
